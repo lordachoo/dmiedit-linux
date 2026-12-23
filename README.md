@@ -72,11 +72,3 @@ cd dmiedit-linux
 make
 sudo ./dmiedit get        # read-only: show every field
 ```
-
-## Keep out of this repo
-
-- **Output from `board-check.sh`** (`board1/`, `board1.tar.gz` and similar). It
-  contains a unit's serial numbers and UUID.
-- **Anyone who shouldn't have AMI's files.** `DMI/` and `decomp/` are AMI's
-  material. Check the license terms before giving others access or making the
-  repo public.
